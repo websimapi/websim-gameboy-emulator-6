@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameBoy Emulator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>GameBoy Emulator</h1>
+        <div class="emulator-container">
+            <div id="game"></div>
+        </div>
+        <div class="instructions">
+            <h2>Instructions</h2>
+            <p>Controls:</p>
+            <ul>
+                <li>Arrow keys: D-pad</li>
+                <li>Z: A button</li>
+                <li>X: B button</li>
+                <li>Enter: Start</li>
+                <li>Shift: Select</li>
+            </ul>
+            <p>Note: You'll need to provide your own GameBoy ROM files (not included for copyright reasons).</p>
+        </div>
+    </div>
+
+    <!-- EmulatorJS Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/emulatorjs@1.2.1/data/loader.js"></script>
+    <script src="script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
