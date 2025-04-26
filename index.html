@@ -9,6 +9,11 @@
 <body>
     <div class="container">
         <h1>GameBoy Emulator</h1>
+        <div class="upload-section">
+            <label for="rom-file" class="upload-button">Select ROM File</label>
+            <input type="file" id="rom-file" accept=".gb,.gbc" class="file-input">
+            <p id="file-name">No file selected</p>
+        </div>
         <div class="emulator-container">
             <div id="game"></div>
         </div>
@@ -22,16 +27,21 @@
                 <li>Enter: Start</li>
                 <li>Shift: Select</li>
             </ul>
-            <p>Note: You'll need to provide your own GameBoy ROM files (not included for copyright reasons).</p>
+            <p class="important-note">Note: You must provide your own GameBoy ROM files (.gb or .gbc format). The emulator cannot function without a valid ROM file.</p>
         </div>
     </div>
 
-    <!-- EmulatorJS Scripts - updated to correct CDN paths -->
+    <!-- EmulatorJS Scripts -->
     <script type="text/javascript">
         window.EJS_player = '#game';
         window.EJS_core = 'gb';
         window.EJS_pathtodata = 'https://cdn.jsdelivr.net/gh/ethanaobrien/emulatorjs@main/data/';
-        window.EJS_gameUrl = ''; // Empty means user will be prompted to select a file
+        window.EJS_gameUrl = ''; // Will be set via JavaScript
+        window.EJS_saveStateDir = '/';
+        window.EJS_biosUrl = '';
+        window.EJS_gameName = 'gameboy-game';
+        window.EJS_netplayUrl = '';
+        window.EJS_startOnLoaded = false;
     </script>
     <script src="https://cdn.jsdelivr.net/gh/ethanaobrien/emulatorjs@main/data/loader.js"></script>
     <script src="script.js"></script>
